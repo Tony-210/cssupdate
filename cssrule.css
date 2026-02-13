@@ -1,0 +1,44 @@
+/* Quy tắc CSS để tạo kiểu cho thẻ body để sửa đổi thuộc tính họ phông chữ và kích thước phông chữ */
+body {
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ header để sửa đổi thuộc tính màu nền */
+header {
+    background-color: #f0f0f0;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ nav để sửa đổi thuộc tính màu nền */
+nav {
+    background-color: #e0e0e0;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ main để sửa đổi màu nền và thuộc tính kích thước phông chữ */
+main {
+    background-color: #ffffff;
+    font-size: 1rem;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ footer để sửa đổi thuộc tính màu nền */
+footer {
+    background-color: #333333;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ li để sửa đổi các thuộc tính hiển thị và chiều rộng */
+li {
+    display: inline-block;
+    width: 200px;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ h1 để sửa đổi căn chỉnh văn bản, họ phông chữ và thuộc tính màu sắc */
+h1 {
+    text-align: center;
+    font-family: "Georgia", serif;
+    color: #2a2a2a;
+}
+
+/* Quy tắc CSS để tạo kiểu cho thẻ p để sửa đổi thuộc tính chiều cao dòng */
+p {
+    line-height: 1.8;
+}
